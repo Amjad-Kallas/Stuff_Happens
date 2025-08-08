@@ -1,0 +1,114 @@
+GET http://localhost:3001/api/cards
+
+###
+
+GET http://localhost:3001/api/cards/1
+
+###
+
+GET http://localhost:3001/api/cards/randomOne
+
+###
+
+GET http://localhost:3001/api/cards/randomThree
+
+###
+
+POST http://localhost:3001/api/cards
+Content-Type: application/json
+
+{
+    "name": "Test Card",
+    "image": "/images/test.png",
+    "badLuckIndex": 10
+}
+
+###
+
+POST http://localhost:3001/api/users/login
+Content-Type: application/json
+
+{
+    "email": "amjadk@gmail.com",
+    "password": "password"
+}
+
+###
+
+POST http://localhost:3001/api/users/signup
+Content-Type: application/json
+
+{
+    "name": "Test User",
+    "email": "test@test.com",
+    "password": "testpassword"
+}
+
+###
+
+POST http://localhost:3001/api/users/logout
+
+###
+
+POST http://localhost:3001/api/games
+Content-Type: application/json
+
+{
+    "isDemo": true
+}
+
+###
+
+POST http://localhost:3001/api/games
+Content-Type: application/json
+
+{
+    "isDemo": false
+}
+
+###
+
+PUT http://localhost:3001/api/games/1/end
+Content-Type: application/json
+
+{
+    "outcome": "won"
+}
+
+###
+// get all games
+GET http://localhost:3001/api/games
+
+###
+// get a game by id
+GET http://localhost:3001/api/games/1
+
+###
+// get all games for a user
+GET http://localhost:3001/api/games/user/1
+
+###
+// get the state of a game
+GET http://localhost:3001/api/games/1/state
+
+###
+// get the rounds of a game
+POST http://localhost:3001/api/games/1/rounds
+
+###
+
+GET http://localhost:3001/api/games/1/rounds
+
+###
+
+GET http://localhost:3001/api/games/1/playerHand
+
+###
+// make a guess
+POST http://localhost:3001/api/games/1/guess
+Content-Type: application/json
+
+{
+    "cardId": 35,
+    "guessIndex": 4
+}
